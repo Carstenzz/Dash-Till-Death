@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: f18053b11cfb2bf4cb292e8f111baa89
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Merged Spawn0001
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 40
+        width: 409
+        height: 414
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3321256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a5042e445c5d1419f30159c1d13e04
+      internalID: 643975193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0002
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 24
+        width: 409
+        height: 445
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37865168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e249007f2f1905547be14d0141eec99c
+      internalID: -1263634413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0003
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 14
+        width: 409
+        height: 463
+      alignment: 9
+      pivot: {x: 0.5, y: 0.40280777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0c444f643eb1e847a766305246b5fe5
+      internalID: 1008320263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0004
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 479
+        width: 409
+        height: 482
+      alignment: 9
+      pivot: {x: 0.5, y: 0.42634854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d95f3e741e5eda34f889362dfebb471d
+      internalID: -1246884188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0005
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 471
+        width: 409
+        height: 498
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44477913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea3891cd7368cf429375e2f6671caf7
+      internalID: -1296992887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0006
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 456
+        width: 409
+        height: 517
+      alignment: 9
+      pivot: {x: 0.5, y: 0.46518376}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70bdfc5b60160364a8620a7a821e6b1f
+      internalID: -859888065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0007
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 975
+        width: 409
+        height: 533
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48123828}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768381bb311ad904a8c1bbf0e9d3780c
+      internalID: -1028270972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0008
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 943
+        width: 409
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49635702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b432c997bf40654ba0c99c7bc47efa5
+      internalID: 1250115780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0009
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1494
+        width: 409
+        height: 553
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3dc33f822e75c45816c54c5d4f9ce1
+      internalID: -91888639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0010
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 392
+        width: 409
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49635702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece010fce702a9342b94f8e74a5c1ef5
+      internalID: -333343818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0011
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1502
+        width: 409
+        height: 545
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49266055}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b352de3a226dc3f47b083932a87bdd6d
+      internalID: 363532732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0012
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1510
+        width: 409
+        height: 537
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48510242}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6f72b1e14408b844a353cd5bc409b37
+      internalID: -958302707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0013
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1510
+        width: 409
+        height: 537
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48510242}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d917008eca371a34698834135933a81a
+      internalID: 652945934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0014
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 971
+        width: 409
+        height: 537
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48510242}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67f1e0bc4d6943d488b57da5ff2cb1ee
+      internalID: 390056029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Merged Spawn0015
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 963
+        width: 409
+        height: 537
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48510242}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619d0fe95c3b85447abd42956fdb1c05
+      internalID: 740609838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ed2ee861c96ef4c459f54062f60cfe91
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Merged Spawn0001: 643975193
+      Merged Spawn0002: -1263634413
+      Merged Spawn0003: 1008320263
+      Merged Spawn0004: -1246884188
+      Merged Spawn0005: -1296992887
+      Merged Spawn0006: -859888065
+      Merged Spawn0007: -1028270972
+      Merged Spawn0008: 1250115780
+      Merged Spawn0009: -91888639
+      Merged Spawn0010: -333343818
+      Merged Spawn0011: 363532732
+      Merged Spawn0012: -958302707
+      Merged Spawn0013: 652945934
+      Merged Spawn0014: 390056029
+      Merged Spawn0015: 740609838
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

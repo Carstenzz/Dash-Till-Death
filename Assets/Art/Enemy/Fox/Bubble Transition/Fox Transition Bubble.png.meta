@@ -1,0 +1,448 @@
+fileFormatVersion: 2
+guid: cfd45833daf5ca043897de8fc1290334
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fox Transition Bubble0001
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 343
+        width: 435
+        height: 346
+      alignment: 9
+      pivot: {x: 0.7045977, y: 0.88583815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e9485eea307fa46b956f0dbdf4e1b7
+      internalID: -2130707022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0002
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 92
+        width: 441
+        height: 361
+      alignment: 9
+      pivot: {x: 0.6950113, y: 0.8490305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd6441095385214db9f31b4975c8288
+      internalID: 1357841836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0003
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1063
+        width: 492
+        height: 487
+      alignment: 9
+      pivot: {x: 0.6229675, y: 0.6293635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e57c02b6f336d45971f71b2644cfb7
+      internalID: 2060036617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0004
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 363
+        width: 547
+        height: 534
+      alignment: 9
+      pivot: {x: 0.5603291, y: 0.57397}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29840677be6b80942b50aa75b9ffbe14
+      internalID: 164870824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0005
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1446
+        width: 613
+        height: 601
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50998336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 807f1825ac83fc4469fd533bc6e7521f
+      internalID: 1994844624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0006
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1434
+        width: 613
+        height: 613
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b58cab79f528347920be3507f8624e
+      internalID: -258550382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0007
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 819
+        width: 613
+        height: 613
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c096ce18d0366cd489e0d419b4ae3746
+      internalID: -1893410998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0008
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 819
+        width: 613
+        height: 613
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61b95ceee32c934eb4bae2bc0386a25
+      internalID: 339349602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0009
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 223
+        width: 613
+        height: 594
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48400673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fb0a85fe1ab3274998d0701aba03810
+      internalID: -168118497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0010
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 899
+        width: 613
+        height: 545
+      alignment: 9
+      pivot: {x: 0.5, y: 0.43761468}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16fea6787bc2ebb42a94c804a6f674b1
+      internalID: -1196171878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0011
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1552
+        width: 612
+        height: 495
+      alignment: 9
+      pivot: {x: 0.499183, y: 0.3808081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62242e01e9cfed04fafbd998e313e60c
+      internalID: -1083522259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0012
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 691
+        width: 588
+        height: 370
+      alignment: 9
+      pivot: {x: 0.4787415, y: 0.17162162}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5012c5014f9f4204d889af4f4fbbce36
+      internalID: 162812280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0013
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 45
+        width: 549
+        height: 316
+      alignment: 9
+      pivot: {x: 0.4417122, y: 0.030063292}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25b6ece56a2ab9745992c2fa60788ec1
+      internalID: -1682389133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Transition Bubble0014
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 455
+        width: 428
+        height: 234
+      alignment: 9
+      pivot: {x: 0.3025701, y: -0.30982906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2215d0f4a782f1c4b8354689464b4aa5
+      internalID: -680666837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5ad7cfbc8402a83449d8517ab311b8f3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Fox Transition Bubble0001: -2130707022
+      Fox Transition Bubble0002: 1357841836
+      Fox Transition Bubble0003: 2060036617
+      Fox Transition Bubble0004: 164870824
+      Fox Transition Bubble0005: 1994844624
+      Fox Transition Bubble0006: -258550382
+      Fox Transition Bubble0007: -1893410998
+      Fox Transition Bubble0008: 339349602
+      Fox Transition Bubble0009: -168118497
+      Fox Transition Bubble0010: -1196171878
+      Fox Transition Bubble0011: -1083522259
+      Fox Transition Bubble0012: 162812280
+      Fox Transition Bubble0013: -1682389133
+      Fox Transition Bubble0014: -680666837
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

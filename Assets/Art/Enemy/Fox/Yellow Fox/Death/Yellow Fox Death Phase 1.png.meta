@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: c5b6000df2b8dc640938a34c14d419ce
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow Fox Death animation1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b79feebd6400f94ca3b3cdd5752a589
+      internalID: 1092028661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation10
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.48663697, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0022dd007273674e9a995e6d731a528
+      internalID: 2119795976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation11
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5089087, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d6090468591f74bab81ac6208a0f1f
+      internalID: -269573207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation12
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.53563476, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8115ae0cd765c2b4589f9680820b6521
+      internalID: -257598820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation13
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5089087, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e0be24038df8a249ba240cb63c88020
+      internalID: 1424213648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation14
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.48663697, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4dd23919673cb409465985a69d45e6
+      internalID: 829790910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation15
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 309
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5089087, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48cbc444984cab640b53d25918670dc5
+      internalID: -1205189612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation2
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 889
+        width: 446
+        height: 578
+      alignment: 9
+      pivot: {x: 0.4473094, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed700db7c8b388647af16fc6d7994643
+      internalID: -251162532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 889
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f9ec51cf27e1c4c8568cc3636e6d08
+      internalID: 1202757304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation4
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 889
+        width: 447
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5514541, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e443c45b833e4ab4f98d791d3b7ef5f5
+      internalID: 1327246566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 309
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d6d2cfc6d08024db8bd909ca11fa50
+      internalID: -1595435183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation6
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.4611111, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d3fb9863809e24d909725bd1f5ede2
+      internalID: -798978794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation7
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 420e16ce8e632ef4fab39af77927399f
+      internalID: -1938912432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation8
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5411111, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5285ea5333c9a443bf64cd772d7714d
+      internalID: -1990034288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Fox Death animation9
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 449
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5089087, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69629355a802314448d3074e235ee797
+      internalID: -378403918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: db220c7a8d346e14b9103c09ead058d6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Yellow Fox Death animation1: 1092028661
+      Yellow Fox Death animation10: 2119795976
+      Yellow Fox Death animation11: -269573207
+      Yellow Fox Death animation12: -257598820
+      Yellow Fox Death animation13: 1424213648
+      Yellow Fox Death animation14: 829790910
+      Yellow Fox Death animation15: -1205189612
+      Yellow Fox Death animation2: -251162532
+      Yellow Fox Death animation3: 1202757304
+      Yellow Fox Death animation4: 1327246566
+      Yellow Fox Death animation5: -1595435183
+      Yellow Fox Death animation6: -798978794
+      Yellow Fox Death animation7: -1938912432
+      Yellow Fox Death animation8: -1990034288
+      Yellow Fox Death animation9: -378403918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

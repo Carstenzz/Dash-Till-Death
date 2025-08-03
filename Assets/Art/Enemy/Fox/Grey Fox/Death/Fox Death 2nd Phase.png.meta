@@ -1,0 +1,404 @@
+fileFormatVersion: 2
+guid: a737166ff11ae054daaa40c48fb0a46c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0001
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 105
+        width: 450
+        height: 579
+      alignment: 9
+      pivot: {x: 0.19777778, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 122d0f3026c73814b9431e9095790e02
+      internalID: -1283323039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0002
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 121
+        width: 467
+        height: 563
+      alignment: 9
+      pivot: {x: 0.2719486, y: 0.51420957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f929c676ce00c041ac465c2b4e2968f
+      internalID: 288668585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0003
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 319
+        width: 504
+        height: 542
+      alignment: 9
+      pivot: {x: 0.33531746, y: 0.53413284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b92f30d08a30f746a8cbe14bced55bb
+      internalID: 364732831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0004
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 863
+        width: 518
+        height: 518
+      alignment: 9
+      pivot: {x: 0.3918919, y: 0.5588803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33452cf6243beaa4c81f2be51cd08b90
+      internalID: 1644443640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0005
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 686
+        width: 656
+        height: 504
+      alignment: 9
+      pivot: {x: 0.43445122, y: 0.5744048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ad33e611bd92714e8c5c99951d65f7f
+      internalID: -785101406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0006
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1583
+        width: 690
+        height: 464
+      alignment: 9
+      pivot: {x: 0.4826087, y: 0.6239224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede83e0bdc1961749a01dab2bd4b09ab
+      internalID: -109160395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0007
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1192
+        width: 673
+        height: 389
+      alignment: 9
+      pivot: {x: 0.52600294, y: 0.74421597}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9faed365ea467e54492cdad8decd4500
+      internalID: 501179954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0008
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1383
+        width: 670
+        height: 345
+      alignment: 9
+      pivot: {x: 0.5537313, y: 0.83913046}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a41b8799d73ec52418ada80188785a7b
+      internalID: -903144062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0009
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1730
+        width: 683
+        height: 317
+      alignment: 9
+      pivot: {x: 0.5431918, y: 0.9132492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ece79310fa140e4ebe042ea79275e72
+      internalID: -797377095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0010
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1411
+        width: 680
+        height: 317
+      alignment: 9
+      pivot: {x: 0.54558825, y: 0.9132492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b749fc9c811b2aa44962f090ad80b529
+      internalID: 209459193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0011
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 1730
+        width: 669
+        height: 317
+      alignment: 9
+      pivot: {x: 0.55455905, y: 0.9132492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26fdb64b7be79948b0cbbcd9aa9b695
+      internalID: 726745520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fox Death 2nd Sequence0001.png0012
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1092
+        width: 661
+        height: 317
+      alignment: 9
+      pivot: {x: 0.5612708, y: 0.9132492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ea6dd1f0cfa3b418792cced14f31ca
+      internalID: -400818554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: cf1e497aeb0bd9848823d4f18d608564
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Fox Death 2nd Sequence0001.png0001: -1283323039
+      Fox Death 2nd Sequence0001.png0002: 288668585
+      Fox Death 2nd Sequence0001.png0003: 364732831
+      Fox Death 2nd Sequence0001.png0004: 1644443640
+      Fox Death 2nd Sequence0001.png0005: -785101406
+      Fox Death 2nd Sequence0001.png0006: -109160395
+      Fox Death 2nd Sequence0001.png0007: 501179954
+      Fox Death 2nd Sequence0001.png0008: -903144062
+      Fox Death 2nd Sequence0001.png0009: -797377095
+      Fox Death 2nd Sequence0001.png0010: 209459193
+      Fox Death 2nd Sequence0001.png0011: 726745520
+      Fox Death 2nd Sequence0001.png0012: -400818554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

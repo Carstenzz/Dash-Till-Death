@@ -1,0 +1,404 @@
+fileFormatVersion: 2
+guid: 67464fff4a601184ab38f7769254420a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0001
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 1093
+        width: 180
+        height: 65
+      alignment: 9
+      pivot: {x: -4.3944445, y: 1.0923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b061caf430b2554aab30cd28dcb207a
+      internalID: 772905450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0002
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 682
+        width: 406
+        height: 97
+      alignment: 9
+      pivot: {x: -1.3916256, y: 0.742268}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf33be362b4f1f41b573d0e557eb00a
+      internalID: 855760246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0003
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 456
+        width: 639
+        height: 157
+      alignment: 9
+      pivot: {x: -0.5195618, y: 0.611465}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 136c05c23b6703f49ab30e77530c65b8
+      internalID: -175918234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0004
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 144
+        width: 883
+        height: 199
+      alignment: 9
+      pivot: {x: -0.09966025, y: 0.5527638}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99bc226b64bd8d4e8d4939f8b564239
+      internalID: -1996942182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0005
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 1133
+        height: 244
+      alignment: 9
+      pivot: {x: 0.14298323, y: 0.53688526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff8d3feeb066ea4480e73e072ef8120
+      internalID: -1156930325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0006
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 345
+        width: 1376
+        height: 268
+      alignment: 9
+      pivot: {x: 0.2943314, y: 0.5597015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c282b89a5c4048e4882e2e822731ce90
+      internalID: -1740167365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0007
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 615
+        width: 1539
+        height: 260
+      alignment: 9
+      pivot: {x: 0.36907083, y: 0.5423077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3af9de8cd6c6ae6468f78161ed934326
+      internalID: -814068470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0008
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 877
+        width: 1860
+        height: 281
+      alignment: 9
+      pivot: {x: 0.47795698, y: 0.54448396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ac3c6608bb50a446af32406dc800684
+      internalID: 1078394652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0009
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1160
+        width: 1887
+        height: 282
+      alignment: 9
+      pivot: {x: 0.4854266, y: 0.54964536}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59007e91abbacad4bacd2f68989470fa
+      internalID: 672626749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0010
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1444
+        width: 1919
+        height: 292
+      alignment: 9
+      pivot: {x: 0.4940073, y: 0.5376712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3aa1809da88e5a4280b56ee721c04ea
+      internalID: -1599531206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0011
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1738
+        width: 1930
+        height: 309
+      alignment: 9
+      pivot: {x: 0.4968912, y: 0.49514562}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a2c4e79912e2be40a2c0098cda65d39
+      internalID: 1322654160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enhanced dash vfx updated0012
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 781
+        width: 175
+        height: 310
+      alignment: 9
+      pivot: {x: 5.5485716, y: 0.4935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be187b931fb01834e864d9e0a70ba2c6
+      internalID: 545212306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: dd0a07c0fdadb414e929d35fb5bbc7ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      enhanced dash vfx updated0001: 772905450
+      enhanced dash vfx updated0002: 855760246
+      enhanced dash vfx updated0003: -175918234
+      enhanced dash vfx updated0004: -1996942182
+      enhanced dash vfx updated0005: -1156930325
+      enhanced dash vfx updated0006: -1740167365
+      enhanced dash vfx updated0007: -814068470
+      enhanced dash vfx updated0008: 1078394652
+      enhanced dash vfx updated0009: 672626749
+      enhanced dash vfx updated0010: -1599531206
+      enhanced dash vfx updated0011: 1322654160
+      enhanced dash vfx updated0012: 545212306
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: 7e719702aefe72b46beee1fe77c4496b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Grey Fox Death1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7149728df3a744c45860a8f06f7f4a78
+      internalID: -1875095941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death10
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.47666666, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9ccb09fe48a7534cacde5f2918900f9
+      internalID: 1361260679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death11
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ffcca797aba61418deda3635fb08c9
+      internalID: -1566668378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death12
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5388889, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8925c19fe643b4429663e2e3c247552
+      internalID: 1666974217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death13
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc22347e4be73740a14e7c969363b87
+      internalID: 202814389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death14
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.47666666, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d7e349968b9e441b680f11819a65f0
+      internalID: -272173651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death15
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c12dc0492e912e4f9b1f4bfe0620afc
+      internalID: 1252249316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death2
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 309
+        width: 446
+        height: 578
+      alignment: 9
+      pivot: {x: 0.4473094, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5d57fb25268cf45a99b1ed1add4865
+      internalID: 784344448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 889
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73aef46752ccc2a45be73c066eadfb53
+      internalID: 1718205345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death4
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 889
+        width: 447
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5514541, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fa46d87642805b418834c28208f7322
+      internalID: 930161828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 309
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96fed3766ee57dd43908957ed56ddfba
+      internalID: -1784449815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death6
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 309
+        width: 446
+        height: 578
+      alignment: 9
+      pivot: {x: 0.4473094, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f81cbb4bc4993142808004a7fb83ada
+      internalID: -2077141522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death7
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac54d5ec438e494794701e5ae9afc59
+      internalID: 664860218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death8
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.5411111, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd12412e9b84dd40a1f56dc74ddd6ad
+      internalID: 1702427602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grey Fox Death9
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1469
+        width: 450
+        height: 578
+      alignment: 9
+      pivot: {x: 0.50777775, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d60bf6743a824e44686e435c781d630c
+      internalID: 2096488531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: df220a610c45e3e49aa68040c06a5f5b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Grey Fox Death1: -1875095941
+      Grey Fox Death10: 1361260679
+      Grey Fox Death11: -1566668378
+      Grey Fox Death12: 1666974217
+      Grey Fox Death13: 202814389
+      Grey Fox Death14: -272173651
+      Grey Fox Death15: 1252249316
+      Grey Fox Death2: 784344448
+      Grey Fox Death3: 1718205345
+      Grey Fox Death4: 930161828
+      Grey Fox Death5: -1784449815
+      Grey Fox Death6: -2077141522
+      Grey Fox Death7: 664860218
+      Grey Fox Death8: 1702427602
+      Grey Fox Death9: 2096488531
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

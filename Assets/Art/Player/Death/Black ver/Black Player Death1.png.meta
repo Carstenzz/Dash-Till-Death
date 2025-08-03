@@ -1,0 +1,382 @@
+fileFormatVersion: 2
+guid: cfcf081615d834645b3118877d8060c1
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Death Animation white1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1670
+        width: 396
+        height: 377
+      alignment: 9
+      pivot: {x: 0.50252527, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1862add827bcb4fa791d851bf10599
+      internalID: 676407025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 154
+        width: 392
+        height: 377
+      alignment: 9
+      pivot: {x: 0.47704083, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1b7b7f7675ceb4980f9262aeaed032
+      internalID: 1729287129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white11
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 1670
+        width: 396
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f19bff95ae5c20c43a93997af4827c58
+      internalID: -1079290239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white2
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 912
+        width: 391
+        height: 377
+      alignment: 9
+      pivot: {x: 0.47570333, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a413b0ab6382ff64db37c992822ae4fc
+      internalID: 1039555757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1291
+        width: 395
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5012658, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1a59cf127579d41a59c9b9294cabc9
+      internalID: 908755882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1291
+        width: 390
+        height: 377
+      alignment: 9
+      pivot: {x: 0.525641, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5900144f595699240ba43ed6e303786f
+      internalID: -1052085750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white5
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1670
+        width: 396
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81a287620903064b928eb5fa00b18c2
+      internalID: 886598272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 912
+        width: 392
+        height: 377
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ae28845aa9c91478147870d90e6efc
+      internalID: 686900166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white7
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1670
+        width: 396
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800f6037d57082d4fb5205587b8b9fe2
+      internalID: 1249769601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 533
+        width: 392
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5229592, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d39a0e25b39a2840a1705f247ec7b7d
+      internalID: -13619578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death Animation white9
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1670
+        width: 396
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00198939}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c214a2be5700acb45bc75923eaf833c0
+      internalID: -620667090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 9e954981d736e7d45bd9e9a619ff7abc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Death Animation white1: 676407025
+      Death Animation white10: 1729287129
+      Death Animation white11: -1079290239
+      Death Animation white2: 1039555757
+      Death Animation white3: 908755882
+      Death Animation white4: -1052085750
+      Death Animation white5: 886598272
+      Death Animation white6: 686900166
+      Death Animation white7: 1249769601
+      Death Animation white8: -13619578
+      Death Animation white9: -620667090
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

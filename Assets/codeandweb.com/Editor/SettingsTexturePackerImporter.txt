@@ -1,0 +1,116 @@
+version: 2
+tpsheetFileNames:
+- Assets/Art/Enemy/Fox/Bubble Transition/Fox Transition Bubble.tpsheet
+- Assets/Art/Enemy/Fox/Grey Fox/Death/Fox Death 2nd Phase.tpsheet
+- Assets/Art/Enemy/Fox/Grey Fox/Death/Grey Fox Death 1st Phase.tpsheet
+- Assets/Art/Enemy/Fox/Grey Fox/Idle/Grey Fox Idle.tpsheet
+- Assets/Art/Enemy/Fox/Merged/Idle/Merged Fox Idle.tpsheet
+- Assets/Art/Enemy/Fox/Merged/Spawn/Merged Spawn.tpsheet
+- Assets/Art/Enemy/Fox/Yellow Fox/Death/Fox Death 2nd Phase.tpsheet
+- Assets/Art/Enemy/Fox/Yellow Fox/Death/Yellow Fox Death Phase 1.tpsheet
+- Assets/Art/Enemy/Fox/Yellow Fox/idle/Yellow Fox Idle.tpsheet
+- Assets/Art/Enemy/The Eye/Alternatif/the eye2.tpsheet
+- Assets/Art/Enemy/The Eye/the eye.tpsheet
+- Assets/Art/Enemy/Triangle/Asset/Triangle Explosion.tpsheet
+- Assets/Art/Enemy/Triangle/death/Triangle Death1.tpsheet
+- Assets/Art/Enemy/Triangle/Death/Triangle Death1.tpsheet
+- Assets/Art/Enemy/Triangle/Death/Triangle Death2.tpsheet
+- Assets/Art/Enemy/Triangle/death/Triangle Death2.tpsheet
+- Assets/Art/Enemy/Triangle/Idle/Triangle Idle.tpsheet
+- Assets/Art/Enemy/Triangle/Spawn/Triangle Spawn.tpsheet
+- Assets/Art/Enemy/Triangle/Telegraphing/Triangle Telegraphing.tpsheet
+- Assets/Art/Player/Dash Recovery/Dash Recovery.tpsheet
+- Assets/Art/Player/Dash/Dash Atas.tpsheet
+- Assets/Art/Player/Dash/Dash Bawah.tpsheet
+- Assets/Art/Player/Dash/Dash Kanan Atas.tpsheet
+- Assets/Art/Player/Dash/Dash Kanan Bawah.tpsheet
+- Assets/Art/Player/Dash/Dash.tpsheet
+- Assets/Art/Player/Death/Black ver/Black Player Death1.tpsheet
+- Assets/Art/Player/Death/Black ver/Player Death2.tpsheet
+- Assets/Art/Player/Death/Player Death1.tpsheet
+- Assets/Art/Player/Death/PlayerDeath2.tpsheet
+- Assets/Art/Player/Enhanced Dash VFX/Enhanced Dash VFX.tpsheet
+- Assets/Art/Player/Enhanced Dash VFX/updated enhanced dash vfx.tpsheet
+- Assets/Art/Player/Hit/Hit.tpsheet
+- Assets/Art/Player/Jump/jump.tpsheet
+- Assets/Art/Player/Normal Dash VFX/Normal Dash VFX.tpsheet
+- Assets/Art/Player/Normal Dash VFX/Updated Dash VFX.tpsheet
+- Assets/Art/Player/Walk/walk.tpsheet
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.tpsheet
+textureFileNames:
+- Assets/Art/Enemy/Fox/Bubble Transition/Fox Transition Bubble.png
+- Assets/Art/Enemy/Fox/Grey Fox/Death/Fox Death 2nd Phase.png
+- Assets/Art/Enemy/Fox/Grey Fox/Death/Grey Fox Death 1st Phase.png
+- Assets/Art/Enemy/Fox/Grey Fox/Idle/Grey Fox Idle.png
+- Assets/Art/Enemy/Fox/Merged/Idle/Merged Fox Idle.png
+- Assets/Art/Enemy/Fox/Merged/Spawn/Merged Spawn.png
+- Assets/Art/Enemy/Fox/Yellow Fox/Death/Fox Death 2nd Phase.png
+- Assets/Art/Enemy/Fox/Yellow Fox/Death/Yellow Fox Death Phase 1.png
+- Assets/Art/Enemy/Fox/Yellow Fox/idle/Yellow Fox Idle.png
+- Assets/Art/Enemy/The Eye/Alternatif/the eye2.png
+- Assets/Art/Enemy/The Eye/the eye.png
+- Assets/Art/Enemy/Triangle/Asset/Triangle Explosion.png
+- Assets/Art/Enemy/Triangle/death/Triangle Death1.png
+- Assets/Art/Enemy/Triangle/Death/Triangle Death1.png
+- Assets/Art/Enemy/Triangle/Death/Triangle Death2.png
+- Assets/Art/Enemy/Triangle/death/Triangle Death2.png
+- Assets/Art/Enemy/Triangle/Idle/Triangle Idle.png
+- Assets/Art/Enemy/Triangle/Spawn/Triangle Spawn.png
+- Assets/Art/Enemy/Triangle/Telegraphing/Triangle Telegraphing.png
+- Assets/Art/Player/Dash Recovery/Dash Recovery.png
+- Assets/Art/Player/Dash/Dash Atas.png
+- Assets/Art/Player/Dash/Dash Bawah.png
+- Assets/Art/Player/Dash/Dash Kanan Atas.png
+- Assets/Art/Player/Dash/Dash Kanan Bawah.png
+- Assets/Art/Player/Dash/Dash1.png
+- Assets/Art/Player/Death/Black ver/Black Player Death1.png
+- Assets/Art/Player/Death/Black ver/Player Death2.png
+- Assets/Art/Player/Death/Player Death1.png
+- Assets/Art/Player/Death/PlayerDeath2.png
+- Assets/Art/Player/Enhanced Dash VFX/Enhanced Dash VFX.png
+- Assets/Art/Player/Enhanced Dash VFX/updated enhanced dash vfx.png
+- Assets/Art/Player/Hit/Hit.png
+- Assets/Art/Player/Jump/jump.png
+- Assets/Art/Player/Normal Dash VFX/Normal Dash VFX.png
+- Assets/Art/Player/Normal Dash VFX/Updated Dash VFX.png
+- Assets/Art/Player/Walk/walk.png
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.png
+normalmapFileNames:
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- Assets/codeandweb.com/Example/SpriteSheet/sprites_n.png
+enableDebugOutput: 0
